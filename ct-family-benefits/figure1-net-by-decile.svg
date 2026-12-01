@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="331.2pt" viewBox="0 0 475.2 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T11:05:18.354663</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 475.2 331.2 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.04 284.1 
+L 461.16 284.1 
+L 461.16 60.408 
+L 14.04 60.408 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 34.363636 123.843045 
+L 59.768182 123.843045 
+L 59.768182 76.199987 
+L 34.363636 76.199987 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 76.704545 123.843045 
+L 102.109091 123.843045 
+L 102.109091 86.950558 
+L 76.704545 86.950558 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 119.045455 123.843045 
+L 144.45 123.843045 
+L 144.45 89.020544 
+L 119.045455 89.020544 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 161.386364 123.843045 
+L 186.790909 123.843045 
+L 186.790909 96.332267 
+L 161.386364 96.332267 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 203.727273 123.843045 
+L 229.131818 123.843045 
+L 229.131818 105.580429 
+L 203.727273 105.580429 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 246.068182 123.843045 
+L 271.472727 123.843045 
+L 271.472727 114.494722 
+L 246.068182 114.494722 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 288.409091 123.843045 
+L 313.813636 123.843045 
+L 313.813636 119.035336 
+L 288.409091 119.035336 
+z
+" clip-path="url(#p853a008530)"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 330.75 123.843045 
+L 356.154545 123.843045 
+L 356.154545 130.553805 
+L 330.75 130.553805 
+z
+" clip-path="url(#p853a008530)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 373.090909 123.843045 
+L 398.495455 123.843045 
+L 398.495455 161.70375 
+L 373.090909 161.70375 
+z
+" clip-path="url(#p853a008530)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 415.431818 123.843045 
+L 440.836364 123.843045 
+L 440.836364 266.104479 
+L 415.431818 266.104479 
+z
+" clip-path="url(#p853a008530)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="47.065909" y="297.476953" transform="rotate(-0 47.065909 297.476953)">D1</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="89.406818" y="297.476953" transform="rotate(-0 89.406818 297.476953)">D2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="131.747727" y="297.476953" transform="rotate(-0 131.747727 297.476953)">D3</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="174.088636" y="297.476953" transform="rotate(-0 174.088636 297.476953)">D4</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="216.429545" y="297.476953" transform="rotate(-0 216.429545 297.476953)">D5</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="258.770455" y="297.476953" transform="rotate(-0 258.770455 297.476953)">D6</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="301.111364" y="297.476953" transform="rotate(-0 301.111364 297.476953)">D7</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="343.452273" y="297.476953" transform="rotate(-0 343.452273 297.476953)">D8</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="385.793182" y="297.476953" transform="rotate(-0 385.793182 297.476953)">D9</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="428.134091" y="297.476953" transform="rotate(-0 428.134091 297.476953)">D10</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_11">
+    <path d="M 14.04 123.843045 
+L 461.16 123.843045 
+" clip-path="url(#p853a008530)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="47.065909" y="71.006577" transform="rotate(-0 47.065909 71.006577)">+$1,427</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="89.406818" y="81.757148" transform="rotate(-0 89.406818 81.757148)">+$1,105</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="131.747727" y="83.827134" transform="rotate(-0 131.747727 83.827134)">+$1,043</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="174.088636" y="91.138857" transform="rotate(-0 174.088636 91.138857)">+$824</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="216.429545" y="100.387019" transform="rotate(-0 216.429545 100.387019)">+$547</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="258.770455" y="109.301312" transform="rotate(-0 258.770455 109.301312)">+$280</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="301.111364" y="113.841926" transform="rotate(-0 301.111364 113.841926)">+$144</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="343.452273" y="141.203113" transform="rotate(-0 343.452273 141.203113)">-$201</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="385.793182" y="172.353059" transform="rotate(-0 385.793182 172.353059)">-$1,134</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="428.134091" y="276.753788" transform="rotate(-0 428.134091 276.753788)">-$4,261</text>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(4.752 21.115238)">Figure 1. Average net gain per household from a $4,233</text>
+   <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(4.752 36.718793)">child benefit funded by a 2% payroll tax, by income decile</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="4.752" y="327.888" transform="rotate(-0 4.752 327.888)">Black = net gain, gray = net loss. Source: 2024 ACS PUMS, author's calculations.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p853a008530">
+   <rect x="14.04" y="60.408" width="447.12" height="223.692"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="316.8pt" viewBox="0 0 475.2 316.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T11:05:18.398778</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 316.8 
+L 475.2 316.8 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 205.7525 283.752 
+L 461.16 283.752 
+L 461.16 58.392 
+L 205.7525 58.392 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 205.7525 90.586286 
+L 416.463687 90.586286 
+L 416.463687 68.635636 
+L 205.7525 68.635636 
+z
+" clip-path="url(#p102515f2f3)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 205.7525 127.170701 
+L 304.084387 127.170701 
+L 304.084387 105.220052 
+L 205.7525 105.220052 
+z
+" clip-path="url(#p102515f2f3)"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 205.7525 163.755117 
+L 265.773262 163.755117 
+L 265.773262 141.804468 
+L 205.7525 141.804468 
+z
+" clip-path="url(#p102515f2f3)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 205.7525 200.339532 
+L 249.171775 200.339532 
+L 249.171775 178.388883 
+L 205.7525 178.388883 
+z
+" clip-path="url(#p102515f2f3)" style="fill: #9a9a9a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 205.7525 236.923948 
+L 242.786587 236.923948 
+L 242.786587 214.973299 
+L 205.7525 214.973299 
+z
+" clip-path="url(#p102515f2f3)"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 205.7525 273.508364 
+L 222.353987 273.508364 
+L 222.353987 251.557714 
+L 205.7525 251.557714 
+z
+" clip-path="url(#p102515f2f3)"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="84.549945" transform="rotate(-0 202.2525 84.549945)">No earnings in the past year</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="121.134361" transform="rotate(-0 202.2525 121.134361)">Local gov. (incl. teachers)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="157.718777" transform="rotate(-0 202.2525 157.718777)">Self-employed or unpaid</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="194.303192" transform="rotate(-0 202.2525 194.303192)">Earned under $2,325</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="230.8871" transform="rotate(-0 202.2525 230.8871)">State government</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="202.2525" y="267.472023" transform="rotate(-0 202.2525 267.472023)">Federal government</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 205.7525 283.752 
+L 205.7525 58.392 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="419.656281" y="82.728149" transform="rotate(-0 419.656281 82.728149)">16.5%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="307.276981" y="119.312564" transform="rotate(-0 307.276981 119.312564)">7.7%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="268.965856" y="155.89698" transform="rotate(-0 268.965856 155.89698)">4.7%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="252.364369" y="192.481395" transform="rotate(-0 252.364369 192.481395)">3.4%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="245.979181" y="229.065811" transform="rotate(-0 245.979181 229.065811)">2.9%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="225.546581" y="265.650226" transform="rotate(-0 225.546581 265.650226)">1.3%</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(4.752 20.683238)">Figure 2. Women aged 18–45 outside CT Paid Leave,</text>
+   <text style="font-size: 13px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif" transform="translate(4.752 36.286793)">by reason (36% in total)</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10.5px; font-family: 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: start" x="4.752" y="313.632" transform="rotate(-0 4.752 313.632)">Black = public sector (upper bounds). Source: 2024 ACS PUMS, author's calculations.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p102515f2f3">
+   <rect x="205.7525" y="58.392" width="255.4075" height="225.36"/>
+  </clipPath>
+ </defs>
+</svg>
